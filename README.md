@@ -1,2 +1,2 @@
-# youdontknowhoiam.github.io
+# youdontknowhoiam.org
 You Are An Idiot! When This Timer Stops You Will Know How To Keep An Idiot In Suspense! Time Elapsed: 1 year, 6 months, 1 ...
